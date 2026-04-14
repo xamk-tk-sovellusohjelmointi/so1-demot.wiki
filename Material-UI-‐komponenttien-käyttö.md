@@ -1,6 +1,6 @@
 # Material UI -komponenttien käytön yleisohje
 
-Tämä on yleisohje kaikkien Material UI -komponenttien käyttöön React-sovelluksissa. Huomioi, että jokaisella komponentilla on omat käyttöohjeensa, eivätkä kaikki komponentit toimi samalla tavalla.
+Tämä on yleisohje kaikkien Material UI -komponenttien käyttöön React-sovelluksissa. Huomioi, että jokaisella komponentilla on omat käyttöohjeensa, eivätkä kaikki komponentit toimi samalla tavalla. Löydät kaikki Material UI -komponentit [täältä](https://v7.mui.com/material-ui/all-components/).
 
 ## Pika-aloitus
 
