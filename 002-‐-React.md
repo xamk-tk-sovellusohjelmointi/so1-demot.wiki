@@ -8,3 +8,17 @@ React-sovellukset koostuvat komponenteista, jotka ovat käyttöliittymän osia. 
 
 > [!IMPORTANT]
 > Materiaaleissa opiskellaan React-sovellusten toteutusta TypeScript-ohjelmointikielellä JavaScriptin sijaan. Vaikka suurin osa Reactiin liittyvistä materiaaleista ja sisällöstä onkin toteutettu ensisijaisesti JavaScript-koodin esimerkein, niin nämä ovat suoraan rinnastettavissa TypeScript-kielelle, koska TypeScript on JavaScript-kieleen pohjautuva ylijoukko.
+
+# Reactin asentaminen ja käyttöönotto
+
+React-sovellusten rakentamiseen suositellaan jonkin sovelluskehyksen (framework) käyttöä. Toinen vaihtoehto on käyttää kehittäjätyökaluja kuten [Vite](https://vite.dev/). Vite on verkkosovellusten kehittämiseen suunniteltu Node.js-pohjainen kehtystyökalu, jolla voidaan rakentaa hyvin yksinkertaisesti ja nopeasti täysi React/TypeScript-kehitysympäristö verkkosovellusten toteuttamiseen. Sinulla tulee vain olla asennettuna [Node.js](https://nodejs.org/en/download), joka on JavaScript-suoritusympäristö ja jokin ohjelmointiin soveltuva tekstieditori kuten [Visual Studio Code](https://code.visualstudio.com/download).
+
+## React/TypeScript-kehitysympäristön asentaminen Vite-kehitystyökaluilla
+
+1. Avaa VS Code uudessa tyhjässä kansiossa (projektikansio) tai GitHubista kloonatussa paikallisessa repositoriossa (oppimistehtävät).
+2. Avaa komentokehote (Terminal) ja suorita komento:
+    - `npm create vite@latest . -- --template react-ts`
+3. Seuraa asennusohjeita oletusasetuksilla. Asenna ja käynnistä Vite-kehitysympäristö.
+    - Kehitysympäristön asentaminen `npm install`
+    - Kehityspalvelimen käynnistäminen `npm run dev`
+
