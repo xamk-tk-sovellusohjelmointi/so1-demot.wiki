@@ -4,7 +4,7 @@ Tämä on yleisohje kaikkien Material UI -komponenttien käyttöön React-sovell
 
 ## Pika-aloitus
 
-Kun olet asentanut Material UI -kirjaston React-projektiin, voit ottaa minkä tahansa kirjastosta löytyvän komponentin käyttöön seuraamalla TypeScript/ESM -tuontikäytäntöä:
+Kun olet asentanut Material UI -kirjaston React-projektiin, voit ottaa minkä tahansa kirjastosta löytyvän komponentin käyttöön seuraamalla ESM-tuontikäytäntöä:
 
 ```tsx
 import Button from '@mui/material/Button';
