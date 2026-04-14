@@ -3,7 +3,7 @@
 Material UI (MUI) on avoimen lähdekoodin React-komponenttikirjasto, joka perustuu Googlen Material Design -periaatteisiin. MUI tarjoaa kattavan valikoiman valmiita, sellaisenaan käytettäviä komponentteja, joiden avulla voi rakentaa monipuolisesti erilaisia React-sovelluksia. MUI:n käyttö on täysin vapaata ja maksutonta.
 
 > [!IMPORTANT]
-> Huomioi, että MUI ei tuo Reactin päälle korvaavaa toiminnallisuutta. React-sovelluksen toiminta ja tietojen käsittely tapahtuu edelleen taustalla JavaScriptia/TypeScriptia hyödyntäen. MUI on vain kosmeettinen kirjasto käyttöliittymien toteuttamiseen.
+> Huomioi, että MUI ei tuo Reactin päälle korvaavaa toiminnallisuutta. MUI hyödyntää Reactin toiminnallisuutta tuoden vain komponenttien päälle Material Design -sääntöjen mukaisen ulkoasun. React-sovelluksen toiminta ja tietojen käsittely tapahtuu edelleen taustalla JavaScriptia/TypeScriptia hyödyntäen. MUI on vain kosmeettinen kirjasto käyttöliittymien toteuttamiseen.
 
 ## Asentaminen
 
