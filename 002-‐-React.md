@@ -26,7 +26,7 @@ React-sovellusten rakentamiseen suositellaan jonkin sovelluskehyksen (framework)
     - Kehitysympäristön asentaminen `npm install`
     - Kehityspalvelimen käynnistäminen `npm run dev`
 4. Voit avata Vite:n mallipohjasta luodun React-sovelluksen painamalla komentokehotteeseen ilmestyvää kehityspalvelimen osoitteen linkkiä
-    - [`http://localhost:5137/`](http://localhost:5137)
+    - [`http://localhost:5173/`](http://localhost:5173)
 
 Vite:n React/TypeScript-mallipohja näyttää tältä:
 
