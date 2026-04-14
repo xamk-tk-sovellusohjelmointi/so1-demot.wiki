@@ -28,7 +28,7 @@ Material UI on suunniteltu ensisijaisesti mobiililaitteille, josta käyttöliitt
 
 ### CssBaseline
 
-[CssBaseline](https://v7.mui.com/material-ui/react-css-baseline/)-komponentin tarkoituksena on nollata selainten mahdolliset oletustyylit, joiden avulla MUI-kirjastoa käyttävän React-sovelluksen lähtöpiste on yhdenmukainen kaikilla alustoilla. Tämä on hyvä ottaa käyttöön jokaisessa React-sovelluksessa, eikä sitä tarjota oletuksena käyttöön:
+[CssBaseline](https://v7.mui.com/material-ui/react-css-baseline/)-komponentin tarkoituksena on nollata selainten mahdolliset oletustyylit. CssBaselinen avulla MUI-kirjastoa käyttävän React-sovelluksen lähtöpiste on yhdenmukainen kaikilla alustoilla. Tämä on hyvä ottaa käyttöön jokaisessa React-sovelluksessa, eikä sitä tarjota oletuksena käyttöön:
 
 ```tsx
 import * as React from 'react';
