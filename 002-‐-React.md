@@ -30,5 +30,5 @@ React-sovellusten rakentamiseen suositellaan jonkin sovelluskehyksen (framework)
 
 Vite:n React/TypeScript-mallipohja näyttää tältä:
 
-<img width="1714" height="1464" alt="vite_template" src="https://github.com/user-attachments/assets/0e2526a2-48fb-4a36-bb66-5956fc2cd030" />
+<img width="auto" height="600" alt="vite_template" src="https://github.com/user-attachments/assets/0e2526a2-48fb-4a36-bb66-5956fc2cd030" />
 
