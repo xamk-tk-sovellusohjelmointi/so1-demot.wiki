@@ -13,11 +13,15 @@ React-sovellukset koostuvat komponenteista, jotka ovat käyttöliittymän osia. 
 
 React-sovellusten rakentamiseen suositellaan jonkin sovelluskehyksen (framework) käyttöä. Toinen vaihtoehto on käyttää kehittäjätyökaluja kuten [Vite](https://vite.dev/). Vite on verkkosovellusten kehittämiseen suunniteltu Node.js-pohjainen kehtystyökalu, jolla voidaan rakentaa hyvin yksinkertaisesti ja nopeasti täysi React/TypeScript-kehitysympäristö verkkosovellusten toteuttamiseen. Sinulla tulee vain olla asennettuna [Node.js](https://nodejs.org/en/download), joka on JavaScript-suoritusympäristö ja jokin ohjelmointiin soveltuva tekstieditori kuten [Visual Studio Code](https://code.visualstudio.com/download).
 
+> [!TIP]
+> Vaikka Node.js onkin JavaScript-suoritusympäristö, sillä voidaan myös suorittaa TypeScript-ohjelmia, kunhan tarpeelliset aputyökalut on asennettu. Vite hoitaa nämä asennukset kehittäjän puolesta.
+
 ## React/TypeScript-kehitysympäristön asentaminen Vite-kehitystyökaluilla
 
 1. Avaa VS Code uudessa tyhjässä kansiossa (projektikansio) tai GitHubista kloonatussa paikallisessa repositoriossa (oppimistehtävät).
 2. Avaa komentokehote (Terminal) ja suorita komento:
     - `npm create vite@latest . -- --template react-ts`
+    - Tämä komento asentaa Vite:n uusimman version nykyiseen kansioon käyttäen React/TypeScript -verkkosovelluksen mallipohjaa. Kyseessä on siis täysin valmis ja toimiva React-sovellus jo sellaisenaan, ja React-ohjelmointi voidaan aloittaa tekemällä muutoksia tähän valmiiseen sovellukseen.
 3. Seuraa asennusohjeita oletusasetuksilla. Asenna ja käynnistä Vite-kehitysympäristö.
     - Kehitysympäristön asentaminen `npm install`
     - Kehityspalvelimen käynnistäminen `npm run dev`
